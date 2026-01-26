@@ -1,5 +1,5 @@
 import React from "react";
-import Rmboimg from "../components/images//img-in.avif";
+import Rmboimg from "./images/img-in.avif";
 
 const cn = (...c) => c.filter(Boolean).join(" ");
 
