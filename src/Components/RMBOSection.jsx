@@ -23,7 +23,7 @@ function StarBox({ filled = true }) {
     <span
       className={cn(
         "grid h-9 w-9 place-items-center rounded-md",
-        filled ? "bg-sky-500 text-white" : "bg-slate-200 text-slate-400"
+        filled ? "bg-sky-500 text-white" : "bg-slate-200 text-slate-400",
       )}
     >
       <Star filled={filled} />
